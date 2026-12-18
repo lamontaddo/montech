@@ -1,44 +1,67 @@
-// src/projects.js
+
 export const projects = [
-    {
-      title: "Monarch Barber — Client",
-      blurb: "Book barbers, manage appointments, receive push notifications.",
-      stack: ["React Native", "Expo", "Stripe", "MongoDB"],
-      image: "/projects/monarch-client.jpg",
-      live: "https://youtu.be/your-demo",        // or a GitHub Pages demo
-      code: "https://github.com/lamontaddo/monarch-client"
-    },
-    {
-      title: "Monarch Barber — Admin",
-      blurb: "Barber dashboard: services, availability, lunch breaks, no-show fees.",
-      stack: ["React Native", "Express", "MongoDB", "WS"],
-      image: "/projects/monarch-admin.jpg",
-      live: "https://youtu.be/your-demo",
-      code: "https://github.com/lamontaddo/monarch-admin"
-    },
-    {
-      title: "AfriVilla Marketplace",
-      blurb: "Pre-loved African fashion marketplace with product detail UX and media.",
-      stack: ["React Native", "Node", "MongoDB", "S3"],
-      image: "/projects/afrivilla.jpg",
-      live: "https://youtu.be/your-demo",
-      code: "https://github.com/lamontaddo/afrivilla"
-    },
-    {
-      title: "Guy Chat",
-      blurb: "Rooms, DMs, avatars, image uploads, presence & message history.",
-      stack: ["RN + Web", "Express", "MongoDB", "WebSocket"],
-      image: "/projects/guychat.jpg",
-      live: "https://youtu.be/your-demo",
-      code: "https://github.com/lamontaddo/guychat"
-    },
-    {
-      title: "Fine Print (AI T&C Summarizer)",
-      blurb: "Paste any ToS and get a human summary with risk flags.",
-      stack: ["Next.js", "Node", "OpenAI", "Vercel"],
-      image: "/projects/fineprint.jpg",
-      live: "https://youtu.be/your-demo",
-      code: "https://github.com/lamontaddo/fine-print"
-    }
-  ]
-  
+  {
+    id: 'indiverse',
+    title: 'IndiVerse',
+    category: 'Social Platform',
+    url: 'https://app.indiverse.me',
+    image: '/showcase/indiverse.webp',
+    color: '#8b5cf6',
+  },
+  {
+    id: 'cuddlebuddy',
+    title: 'CuddleBuddy',
+    category: 'Social Platform',
+    url: 'https://cuddlebuddy.me',
+    image: '/showcase/cuddlebuddy.webp',
+    color: '#ec4899',
+  },
+  {
+    id: 'life-church',
+    title: 'The Life Church',
+    category: 'Church Website',
+    url: 'https://the-life-church.onrender.com',
+    image: '/showcase/life-church.webp',
+    color: '#d4af37',
+  },
+  {
+    id: 'house-of-hope',
+    title: 'House of Hope',
+    category: 'Church Website',
+    url: 'https://house-of-hope-omega.vercel.app',
+    image: '/showcase/house-of-hope.webp',
+    color: '#38bdf8',
+  },
+  {
+    id: 'jister',
+    title: 'Jister',
+    category: 'Digital Platform',
+    url: 'https://jister.me',
+    image: '/showcase/jister.webp',
+    color: '#22c55e',
+  },
+  {
+    id: 'coach',
+    title: 'Coach the Realtor',
+    category: 'Real Estate Platform',
+    url: 'https://coach-the-realtor.onrender.com',
+    image: '/showcase/coach.webp',
+    color: '#d4af37',
+  },
+  {
+    id: 'meprogram',
+    title: 'meProgram',
+    category: 'Personal Development',
+    url: 'https://www.me-program.com',
+    image: '/showcase/meprogram.webp',
+    color: '#6366f1',
+  },
+  {
+    id: 'pdt',
+    title: 'P.D.T.',
+    category: 'Church Website',
+    url: 'https://p-d-t-web.onrender.com',
+    image: '/showcase/pdt.webp',
+    color: '#d4af37',
+  },
+]
